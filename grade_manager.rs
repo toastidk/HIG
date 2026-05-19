@@ -13,7 +13,7 @@ fn main() {
     if calculate_average(variable_2, variable_1, variable_3){
 
         if (calculate_average >= 90.0) {
-            println!("First");
+            println!("Well done!");
         }
     }
 
